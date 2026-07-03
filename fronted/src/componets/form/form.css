@@ -1,0 +1,35 @@
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: rgb(210, 234, 224);
+}
+
+.form-box {
+    width: 400px;
+    padding: 20px;
+    border: 3px solid black;
+    border-radius: 10px;
+    text-align: center;
+    background-color: rgb(6, 75, 135);
+}
+
+.form-box input {
+    width: 350px;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+.form-box button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    background-color: rgb(157, 72, 236);
+    border-radius: 500px;
+}
+
+.CheckBox {
+    margin-top: 50px;
+    padding-right: 100px;
+}

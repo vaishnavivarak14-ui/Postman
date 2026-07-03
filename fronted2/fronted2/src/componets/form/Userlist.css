@@ -1,0 +1,66 @@
+body {
+    background-color: #0f172a; 
+    font-family: 'Segoe UI', sans-serif;
+    color: #f8fafc;
+    margin: 0;
+    padding: 0;
+}
+
+.user-list-container {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.user-list-title {
+    text-align: center;
+    color: #38bdf8; 
+    font-size: 28px;
+    letter-spacing: 1px;
+}
+
+.user-card {
+    background: #1e293b; 
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid #334155;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+
+.user-card:hover {
+    border-color: #38bdf8; 
+    box-shadow: 0 0 15px rgba(56, 189, 248, 0.2);
+}
+
+.user-card h3 {
+    margin-top: 0;
+    color: #ffffff;
+}
+
+.user-card p {
+    color: #94a3b8;
+}
+
+.button-group {
+    display: flex;
+    margin-top: 15px;
+}
+
+.delete-btn {
+    background: transparent;
+    color: #f87171;
+    border: 1px solid #ef4444; 
+    padding: 8px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.delete-btn:hover {
+    background: #ef4444;
+    color: white;
+    box-shadow: 0 0 10px rgba(239, 68, 68, 0.4);
+}
